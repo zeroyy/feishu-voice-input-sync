@@ -8,3 +8,4 @@ feishu_voice_input/__pycache__/
 .DS_Store
 *.log
 data/
+build/
