@@ -100,7 +100,7 @@ AUTO_FILL_BLACKLIST_APPS=Feishu,Lark,飞书
 - [实施方案](docs/implementation-plan.md)
 - [设计文档](docs/design-overview.md)
 - [变更记录](CHANGELOG.md)
-- [macOS 服务指南](docs/macos-service-guide.md)
+- [macOS 启动指南](docs/macos-startup-guide.md)
 - [GitHub 发布指南](docs/github-publish-guide.md)
 
 ## Auto Fill
