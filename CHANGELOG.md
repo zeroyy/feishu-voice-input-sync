@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.2.1] - 2026-03-19
+
+### Changed
+
+- Reworked the requirements document into a current-version baseline that matches the implemented product behavior.
+- Renamed the macOS startup documentation to better reflect the script-first startup model.
+
 ## [0.2.0] - 2026-03-19
 
 ### Added
